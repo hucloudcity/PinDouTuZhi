@@ -1,0 +1,29 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "拼豆AI首页"
+      }
+    },
+    {
+      "path": "pages/pattern-generator/index",
+      "style": {
+        "navigationBarTitleText": "拼豆图纸生成"
+      }
+    },
+    {
+      "path": "pages/drawing-board/index",
+      "style": {
+        "navigationBarTitleText": "拼豆画板"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "uniIdRouter": {}
+}

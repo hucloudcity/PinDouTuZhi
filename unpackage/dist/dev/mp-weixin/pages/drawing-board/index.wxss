@@ -1,0 +1,272 @@
+@charset "UTF-8";
+/* uni.scss */
+/* 官方CSS变量参考：https://uniapp.dcloud.net.cn/uni-app-plus/uni-ui/css/variable */
+/* 常用颜色变量 */
+/* 背景颜色 */
+/* 字体颜色 */
+/* 边框颜色 */
+/* 阴影 */
+/* 间距 */
+/* 字体大小 */
+/* 圆角 */
+/* 其他 */
+.drawing-board-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #FFD7EB 0%, #D8BFD8 100%);
+  font-family: "PingFang SC", "Helvetica Neue", Helvetica, "microsoft yahei", Arial, sans-serif;
+}
+.custom-nav-bar {
+  background: linear-gradient(90deg, #FF8CBB, #FFB6C1);
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 10px;
+}
+.custom-nav-bar .nav-content {
+  position: relative;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.custom-nav-bar .back-icon {
+  position: absolute;
+  left: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+.custom-nav-bar .nav-title {
+  color: #fff;
+}
+.main-content {
+  flex: 1;
+  padding: 15px;
+  padding-top: 0;
+}
+.controls-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+.controls-section .control-card {
+  flex: 1;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 10px 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.controls-section .control-card .label {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 8px;
+}
+.controls-section .control-card .stepper {
+  display: flex;
+  align-items: center;
+  background-color: #F8F8F8;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.controls-section .control-card .stepper .stepper-btn {
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #FF69B4;
+  background-color: #FFE0F0;
+}
+.controls-section .control-card .stepper .stepper-btn:active {
+  background-color: #FFC0D9;
+}
+.controls-section .control-card .stepper .stepper-value {
+  min-width: 35px;
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+  padding: 0 5px;
+}
+.controls-section .control-card .picker-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 8px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  min-width: 70px;
+  height: 28px;
+}
+.controls-section .control-card .picker-display text {
+  font-size: 13px;
+  color: #333;
+}
+.controls-section .control-card .picker-display .dropdown-arrow {
+  font-size: 10px;
+  color: #999;
+  margin-left: 4px;
+}
+.controls-section .control-card .tool-switch {
+  display: flex;
+  gap: 8px;
+}
+.controls-section .control-card .tool-switch .tool-btn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  background-color: #F8F8F8;
+  font-size: 18px;
+}
+.controls-section .control-card .tool-switch .tool-btn.active {
+  border-color: #FF69B4;
+  background-color: #FFF0F5;
+}
+.canvas-section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.canvas-section .canvas-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.canvas-section .canvas-wrapper .drawing-canvas {
+  border: 1px solid #eee;
+}
+.canvas-section .canvas-wrapper .current-color-indicator {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 4px 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+.canvas-section .canvas-wrapper .current-color-indicator .color-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  margin-right: 6px;
+}
+.canvas-section .canvas-wrapper .current-color-indicator .color-label {
+  font-size: 12px;
+  color: #333;
+  font-weight: bold;
+}
+.canvas-section .canvas-buttons {
+  display: flex;
+  width: 100%;
+  margin-top: 12px;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.canvas-section .canvas-buttons .action-button {
+  flex: 1;
+  min-width: 60px;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  border: none;
+  padding: 0 6px;
+}
+.canvas-section .canvas-buttons .action-button.undo-button {
+  background: linear-gradient(90deg, #A8E063, #56AB2F);
+}
+.canvas-section .canvas-buttons .action-button.redo-button {
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+}
+.canvas-section .canvas-buttons .action-button.clear-button {
+  background: linear-gradient(90deg, #FF6347, #FF8C00);
+}
+.canvas-section .canvas-buttons .action-button.download-button {
+  background: linear-gradient(90deg, #FF69B4, #FFB6C1);
+}
+.color-management-section {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+.color-management-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.color-management-section .section-header .title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+.color-management-section .section-header .subtitle {
+  font-size: 12px;
+  color: #999;
+}
+.color-management-section .color-palette {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+.color-management-section .color-palette .no-data {
+  color: #999;
+  font-size: 14px;
+  text-align: center;
+  width: 100%;
+}
+.color-management-section .color-palette .color-scroll-view {
+  width: 100%;
+  white-space: nowrap;
+}
+.color-management-section .color-palette .color-scroll-view .color-block {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: 2px solid #eee;
+  margin-right: 8px;
+  flex-shrink: 0;
+  position: relative;
+}
+.color-management-section .color-palette .color-scroll-view .color-block.selected {
+  border-color: #FF69B4;
+  border-width: 3px;
+  box-shadow: 0 0 6px rgba(255, 105, 180, 0.4);
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+.color-management-section .color-palette .color-scroll-view .color-block .color-key {
+  font-size: 8px;
+  color: #fff;
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
+  font-weight: bold;
+  pointer-events: none;
+}
